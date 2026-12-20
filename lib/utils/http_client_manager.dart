@@ -309,6 +309,18 @@ class HttpClientManager {
       InterceptorsWrapper(
         onRequest: (options, handler) async {
           await ensureInitialized();
+          final reqHost = options.uri.host;
+          if (reqHost.isNotEmpty && !isLocalOrPrivateHost(reqHost)) {
+            Logger.warning('Blocked non-LAN request to ${options.uri}');
+            handler.reject(
+              DioException(
+                requestOptions: options,
+                type: DioExceptionType.cancel,
+                error: 'Blocked by JioOpenWRT LAN-only guardrail: $reqHost',
+              ),
+            );
+            return;
+          }
           handler.next(options);
         },
         onError: (e, handler) {

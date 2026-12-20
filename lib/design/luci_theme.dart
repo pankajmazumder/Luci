@@ -32,14 +32,14 @@ class LuciTheme {
       );
 
   // YALA Amber (Warm terracotta / soft amber, eye-soothing brand signature)
-  static const Color amberPrimaryLight = Color(0xFFC2410C);
-  static const Color amberSecondaryLight = Color(0xFFB45309);
-  static const Color amberPrimaryDark = Color(0xFFFB923C);
-  static const Color amberSecondaryDark = Color(0xFFFBBF24);
+  static const Color amberPrimaryLight = Color(0xFFD50032);
+  static const Color amberSecondaryLight = Color(0xFFB71C1C);
+  static const Color amberPrimaryDark = Color(0xFFFF1744);
+  static const Color amberSecondaryDark = Color(0xFFFF5252);
 
   // Backward compatibility brand aliases
-  static const Color orangePrimary = Color(0xFFF97316);
-  static const Color orangeSecondary = Color(0xFFFB923C);
+  static const Color orangePrimary = Color(0xFFFF1744);
+  static const Color orangeSecondary = Color(0xFFFF5252);
 
   // Classic Tertiary
   static const Color classicTertiary = Color(0xFFF59E0B);
@@ -60,15 +60,15 @@ class LuciTheme {
   static const Color classicLightOnSurfaceVariant = Color(0xFF4B5563);
 
   // Neutral Charcoal Dark Surfaces (Calming, velvety, zero blue-light eye strain)
-  static const Color classicDarkScaffold = Color(0xFF111318);
-  static const Color classicDarkSurface = Color(0xFF181A20);
-  static const Color classicDarkSurfaceContainerLowest = Color(0xFF0E1014);
-  static const Color classicDarkSurfaceContainerLow = Color(0xFF14161B);
-  static const Color classicDarkSurfaceContainer = Color(0xFF1E2128);
-  static const Color classicDarkSurfaceContainerHigh = Color(0xFF252932);
-  static const Color classicDarkSurfaceContainerHighest = Color(0xFF2C313B);
-  static const Color classicDarkOutline = Color(0xFF3E4450);
-  static const Color classicDarkOutlineVariant = Color(0xFF292D37);
+  static const Color classicDarkScaffold = Color(0xFF08090C);
+  static const Color classicDarkSurface = Color(0xFF12141A);
+  static const Color classicDarkSurfaceContainerLowest = Color(0xFF06070A);
+  static const Color classicDarkSurfaceContainerLow = Color(0xFF0D0F14);
+  static const Color classicDarkSurfaceContainer = Color(0xFF161922);
+  static const Color classicDarkSurfaceContainerHigh = Color(0xFF1D212D);
+  static const Color classicDarkSurfaceContainerHighest = Color(0xFF252A38);
+  static const Color classicDarkOutline = Color(0xFF42202A);
+  static const Color classicDarkOutlineVariant = Color(0xFF2E151D);
   static const Color classicDarkOnSurface = Color(0xFFE5E7EB);
   static const Color classicDarkOnSurfaceVariant = Color(0xFF9CA3AF);
 
@@ -105,17 +105,17 @@ class LuciTheme {
     if (isDark) {
       return ColorScheme.dark(
         primary: amberPrimaryDark,
-        onPrimary: const Color(0xFF1E1B18),
-        primaryContainer: const Color(0xFF431407),
-        onPrimaryContainer: const Color(0xFFFED7AA),
+        onPrimary: const Color(0xFFFFFFFF),
+        primaryContainer: const Color(0xFF3B0812),
+        onPrimaryContainer: const Color(0xFFFFD9DF),
         secondary: amberSecondaryDark,
         onSecondary: const Color(0xFF1E1B18),
-        secondaryContainer: const Color(0xFF451A03),
-        onSecondaryContainer: const Color(0xFFFDE68A),
+        secondaryContainer: const Color(0xFF2E0B12),
+        onSecondaryContainer: const Color(0xFFFFCDD2),
         tertiary: amberSecondaryDark,
         onTertiary: const Color(0xFF1E1B18),
-        tertiaryContainer: const Color(0xFF451A03),
-        onTertiaryContainer: const Color(0xFFFDE68A),
+        tertiaryContainer: const Color(0xFF2E0B12),
+        onTertiaryContainer: const Color(0xFFFFCDD2),
         error: const Color(0xFFF87171),
         onError: const Color(0xFF450A0A),
         errorContainer: const Color(0xFF7F1D1D).withValues(alpha: 0.3),

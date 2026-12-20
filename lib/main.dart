@@ -246,7 +246,7 @@ class _LuCIAppState extends ConsumerState<LuCIApp> {
 
     return MaterialApp(
       navigatorKey: LuciToastManager.navigatorKey,
-      title: 'Yet Another LuCI App',
+      title: 'JioOpenWRT',
       debugShowCheckedModeBanner: false,
       scrollBehavior: const LuciScrollBehavior(),
       theme: lightTheme,

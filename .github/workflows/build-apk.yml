@@ -219,7 +219,7 @@ jobs:
           mkdir -p build/ci-apk-out
 
           if [ "$SPLIT_PER_ABI" = "true" ]; then
-            flutter build apk --split-per-abi --release --flavor community \
+            flutter build apk --dart-define=FDROID_BUILD=true --split-per-abi --release --flavor community \
               --dart-define=FLAVOR=community --dart-define=OFFICIAL_BUILD=true \
               $EXTRA_ARGS
             for f in build/app/outputs/flutter-apk/app-*-community-release.apk; do
@@ -228,7 +228,7 @@ jobs:
             done
           fi
 
-          flutter build apk --release --flavor community \
+          flutter build apk --dart-define=FDROID_BUILD=true --release --flavor community \
             --dart-define=FLAVOR=community --dart-define=OFFICIAL_BUILD=true \
             $EXTRA_ARGS
           cp build/app/outputs/flutter-apk/app-community-release.apk build/ci-apk-out/app-universal-release.apk
